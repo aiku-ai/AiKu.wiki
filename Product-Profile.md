@@ -9,6 +9,10 @@ Haiku readers
 Poem lovers 
 
 ### Features 
+Enter Haiku & Generate Images 
+Browse Aikus
+Share Aikus
+Mobile Friendly app
 
 ### Benefits 
 
